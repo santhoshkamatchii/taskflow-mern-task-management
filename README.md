@@ -215,27 +215,7 @@ Expected response:
 }
 ```
 
-## 7. Screenshots and Demonstration
 
-Screenshots of the application can be added below after running the project.
-
-### Dashboard
-
-![TaskFlow Dashboard](screenshots/dashboard.png)
-
-### Create Task
-
-![Create Task](screenshots/create-task.png)
-
-### Task Management
-
-![Task Management](screenshots/task-management.png)
-
-**Note:** Replace these screenshot paths with actual screenshots committed to the repository.
-
-### Demo Video
-
-Add your demonstration video link here if available.
 
 ## 8. AI Development Experience – Code0
 
